@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omar Calculator — حمّل التطبيق</title>
+<meta name="description" content="حاسبة سريعة وبسيطة للجوال. حمّل تطبيق Omar Calculator مباشرة.">
+<style>
+  :root{
+    --bg:#050a16; --bg2:#0b1730; --cyan:#22d3ee; --blue:#2f6bff; --ink:#eaf2ff; --muted:#93a7c4;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    min-height:100vh; color:var(--ink); font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic",system-ui,sans-serif;
+    background:
+      radial-gradient(900px 500px at 50% -10%, rgba(34,211,238,.18), transparent 60%),
+      radial-gradient(700px 400px at 50% 110%, rgba(47,107,255,.20), transparent 60%),
+      linear-gradient(180deg, var(--bg) 0%, var(--bg2) 100%);
+    display:flex; align-items:center; justify-content:center; padding:32px 20px;
+  }
+  .card{
+    width:100%; max-width:520px; text-align:center;
+    background:rgba(255,255,255,.035);
+    border:1px solid rgba(34,211,238,.22);
+    border-radius:28px; padding:34px 26px 28px;
+    box-shadow:0 0 60px rgba(34,211,238,.14), 0 24px 60px rgba(0,0,0,.45);
+    backdrop-filter:blur(6px);
+  }
+  .icon{
+    width:132px;height:132px;border-radius:30px;display:block;margin:0 auto 20px;
+    box-shadow:0 0 34px rgba(34,211,238,.45);
+  }
+  h1{font-size:26px;margin:0 0 8px;letter-spacing:.3px}
+  .tag{color:var(--muted);font-size:16px;margin:0 0 26px}
+  .btn{
+    display:block; text-decoration:none; color:#04121f; font-weight:700; font-size:18px;
+    padding:16px 20px; border-radius:16px;
+    background:linear-gradient(180deg,#5eead4,#22d3ee 45%,#2f6bff);
+    box-shadow:0 10px 26px rgba(34,211,238,.35);
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .btn:active{transform:translateY(1px);box-shadow:0 6px 18px rgba(34,211,238,.3)}
+  .meta{color:var(--muted);font-size:13px;margin:16px 0 0;line-height:1.9}
+  .note{
+    margin-top:22px;padding-top:18px;border-top:1px solid rgba(147,167,196,.18);
+    color:var(--muted);font-size:13px;line-height:1.9
+  }
+  .brand{margin-top:22px;font-size:13px;color:#6f86a6;letter-spacing:.4px}
+  .brand b{color:#a8bdd8;font-weight:600}
+</style>
+</head>
+<body>
+  <main class="card">
+    <img class="icon" src="icon.png" alt="أيقونة Omar Calculator">
+    <h1>Omar Calculator</h1>
+    <p class="tag">حاسبة سريعة وبسيطة للجوال</p>
+
+    <a class="btn" href="OmarCalculator.apk" download>حمّل التطبيق (APK)</a>
+
+    <p class="meta">لأجهزة أندرويد</p>
+
+    <div class="note">
+      لو ظهرت رسالة تحذير عند التثبيت، اسمح بـ «تثبيت تطبيقات من مصادر غير معروفة» لمتصفحك من الإعدادات.
+    </div>
+
+    <div class="brand"><b>KhaterApps</b> · powered by Omar Khater</div>
+  </main>
+</body>
+</html>
